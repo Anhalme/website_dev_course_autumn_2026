@@ -1,0 +1,53 @@
+.responsive-container {
+      display: flex;
+      flex-wrap: wrap;
+    }
+    
+    .column {
+      flex: 1;
+      padding: 10px;
+    }
+    
+    @media (max-width: 600px) {
+      .column {
+        flex: 100%;
+      }
+    }
+
+    .responsive-image {
+      max-width: 100%;
+      height: auto;
+    }
+    .media-query-box {
+      padding: 20px;
+      text-align: center;
+    }
+    
+    @media (max-width: 500px) {
+      .media-query-box {
+        background-color: rgb(223, 45, 45);
+      }
+    }
+    
+    @media (min-width: 501px) {
+      .media-query-box {
+        background-color: rgb(8, 129, 169);
+      }
+    }
+
+    .responsive-nav .nav-list {
+        padding: 14px 16px;
+      display: block;
+      list-style: none;
+    }
+    
+    @media (max-width: 700px) {
+      .responsive-nav .nav-list {
+        display: none;
+        flex-direction:column;
+      }
+    
+      .responsive-nav .menu-toggle {
+        display: block;
+      }
+    }
