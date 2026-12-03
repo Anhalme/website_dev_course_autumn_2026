@@ -73,3 +73,30 @@
   padding: 20px;
   text-align: center;
 }
+
+.filter-image {
+    filter: grayscale(100%);
+    transition: filter 2s ease;
+      }
+      
+.filter-image:hover {
+    filter: grayscale(0%);
+      }
+
+.quote {
+        position: relative;
+        padding-bottom: 30px;
+        font-family: garamond;
+        font-size: 30px;
+      }
+      
+      .quote::after {
+        content: '"If you have discovered a truth, tell it first to a parrot! Every new truth needs an insistent repetition!" - Mehmet Murat Ildan';
+        font-size: 25px;
+        position: relative;
+        font-family: sans-serif;
+        left: 0;
+        bottom: 10;
+        color: rgb(245, 230, 230);
+      }
+
