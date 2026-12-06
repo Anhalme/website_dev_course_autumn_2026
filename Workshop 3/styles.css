@@ -133,9 +133,12 @@ table {
         color: rgb(245, 230, 230);
       }
 
-      .container {
+
+
+  .container {
   display: flex;
 }
+
 .box {
   padding: 30px;
   background: #ec9a9a;

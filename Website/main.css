@@ -84,19 +84,77 @@
       }
 
 .quote {
-        position: relative;
-        padding-bottom: 30px;
+        position: absolute;
+        right: 40px;
+        top: 50%;
+        padding-bottom: 20px;
         font-family: garamond;
-        font-size: 30px;
+        font-size: 20px;
+        color: rgb(127, 255, 206);
+
       }
       
       .quote::after {
         content: '"If you have discovered a truth, tell it first to a parrot! Every new truth needs an insistent repetition!" - Mehmet Murat Ildan';
-        font-size: 25px;
-        position: relative;
+        font-size: 15px;
+        position: absolute;
+        right: 40px;
+        top: 50%;
         font-family: sans-serif;
         left: 0;
         bottom: 10;
         color: rgb(245, 230, 230);
       }
 
+       @media (max-width: 600px) {
+      .quote {
+        position: static;
+        gap: 20px;
+        color: rgb(1, 0, 0);
+
+      }
+      .quote::after {
+        position: static;
+        color: rgb(1, 0, 0);
+
+      }
+    }
+
+.video-card {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(8px);
+  align-items: center;
+
+}
+video {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  max-height: 450px;
+  object-fit: contain;
+  background: black;
+  border-radius: 10px;
+  justify-content: center;
+}
+    
+button {
+  display: block;
+  margin-top: 10px;
+  padding: 12px 24px;
+
+  border: none;
+  border-radius: 8px;
+  background-color: #013e0c;
+  color: white;
+
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+
+}
