@@ -72,6 +72,18 @@
   background-color:  rgb(103, 243, 131);
   padding: 20px;
   text-align: center;
+  width: 60%;
+  margin: auto;
+
+}
+.image-container {
+  width: 50%;
+}
+
+.image-container img {
+  max-width: 100%;
+  height: auto;
+  display: block;
 }
 
 .filter-image {
@@ -156,4 +168,18 @@ button {
   font-weight: bold;
   cursor: pointer;
 
+}
+
+.words span {
+  display: block;
+  animation: wordSpin 2s infinite;
+  padding: 5px;
+  width: 50%;
+  background: #ec9a9a;
+  margin: 10px;
+        
+}
+@keyframes wordSpin {
+    0%, 30% { transform: translateY(0); }
+    35%, 65% { transform: translateY(-100%); }
 }
