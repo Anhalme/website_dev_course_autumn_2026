@@ -171,15 +171,21 @@ button {
 }
 
 .words span {
-  display: block;
-  animation: wordSpin 2s infinite;
+  color: white;
+  display: inline-block;
+  animation: wordSpin 10s infinite alternate;
   padding: 5px;
-  width: 50%;
-  background: #ec9a9a;
+  width: 30%;
+  background:  rgb(43, 110, 75);
   margin: 10px;
+  text-shadow:
+    0 0 5px #00ffff,
+    0 0 10px #00ffff,
+    0 0 20px #00ffff;
+    
         
 }
 @keyframes wordSpin {
-    0%, 30% { transform: translateY(0); }
-    35%, 65% { transform: translateY(-100%); }
+    0%, 30% { transform: translateX(0); }
+    35%, 65% { transform: translateX(10%); }
 }
