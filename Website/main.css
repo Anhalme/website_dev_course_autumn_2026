@@ -204,3 +204,33 @@ button {
         display: inline;
       }
     }
+
+    table {
+      width: 50%;
+      border-color: #000000;
+    }
+    th, td {
+      border: 1px solid #4e054e;
+      padding: 2px;
+      text-align: center;
+    }
+    
+    th {
+      background-color: #4965f1;
+    }
+
+    tr {
+        background-color: #93eac3;
+        text-align: center;
+    }
+    
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+    }
+    
+    label {
+      font-weight: 900;
+    }
+    
